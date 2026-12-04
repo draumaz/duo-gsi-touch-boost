@@ -1,0 +1,6 @@
+id=duo_touchboost
+name=Duo GSI Touch Boost
+version=1.0
+versionCode=1
+author=draumaz
+description=Raises Adreno 640 GPU clock + GPU bus floor while the touchscreen is in use (stock Qualcomm touch boosts never reach the GSI). Disable here to revert.
