@@ -28,8 +28,16 @@ on this setup, the bottleneck is GPU and memory bandwidth.
 
 ## Install
 
-Download this repository as a zip and install it from the Magisk app (**Modules → Install from storage**),
-then reboot.
+Magisk needs `module.prop` at the root of the zip, so GitHub's "Download ZIP" (which wraps everything in a
+folder) won't install as-is. Build the zip from a clone instead:
+
+```sh
+git clone https://github.com/draumaz/duo-gsi-touch-boost
+cd duo-gsi-touch-boost
+zip -r ../duo-gsi-touch-boost.zip . -x '.git/*'
+```
+
+Copy the zip to the Duo, install it from the Magisk app (**Modules → Install from storage**), then reboot.
 
 ## How it works
 
